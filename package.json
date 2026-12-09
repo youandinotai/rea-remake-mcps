@@ -1,0 +1,23 @@
+{
+  "name": "rea-remake-mcps",
+  "version": "0.1.0",
+  "description": "REA remake MCP servers — expose the rea-remake-anything engine to MCP agents over stdio.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "rea-mcp": "./servers/rea-mcp/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "rea-remake-anything": "file:../rea-remake-anything",
+    "zod": "^4.0.0"
+  },
+  "files": ["servers"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node servers/rea-mcp/index.js"
+  },
+  "keywords": ["mcp", "reverse-engineering", "analysis", "rea"]
+}
